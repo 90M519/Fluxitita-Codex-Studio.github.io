@@ -1,6 +1,6 @@
 # Fluxitita-Codex-Studio.github.io
 
-Fluxitia Codex Studio is an independent one-man studio founded by 90M519.
+Fluxitia Codex Studio is an independent one-man studio founded by **90M519**.
 We turn the flow of knowledge into structured logic and playable worlds.
 
 - Fluxitia: The flow of knowledge and data.
