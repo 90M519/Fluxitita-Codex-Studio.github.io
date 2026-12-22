@@ -9,4 +9,5 @@ I turn the flow of knowledge into structured logic and playable worlds.
 
 ## Contact
 - GitHub: [@90M519](https://github.com/90M519)
+- Email: 90m519@gmail.com
 - Signature: 90M519
